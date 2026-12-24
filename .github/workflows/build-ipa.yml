@@ -1,0 +1,28 @@
+name: Build IPA (unsigned, buat ESign/sideload)
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+jobs:
+  build-ipa:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build app tanpa signing
+        run: |
+          xcodebuild -project App.xcodeproj -target "AUTO-REKAP" -sdk iphoneos -configuration Release \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            -derivedDataPath build build
+      - name: Bungkus jadi IPA
+        run: |
+          APP=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -1)
+          echo "APP=$APP"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry "AUTO-REKAP.ipa" Payload
+          ls -lh "AUTO-REKAP.ipa"
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: AUTO-REKAP-ipa-unsigned
+          path: "AUTO-REKAP.ipa"
