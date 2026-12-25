@@ -1,0 +1,59 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = { };
+	objectVersion = 56;
+	objects = {
+		AA0000000000000000000001 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000005 /* KALKULATOR.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "KALKULATOR.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001; };
+		BB0000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004; };
+		CC0000000000000000000001 = {
+			isa = PBXGroup; children = (AA0000000000000000000001, AA0000000000000000000002, AA0000000000000000000004);
+			path = App; sourceTree = "<group>";
+		};
+		CC0000000000000000000002 = {
+			isa = PBXGroup; children = (CC0000000000000000000001, AA0000000000000000000005); sourceTree = "<group>";
+		};
+		DD0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BB0000000000000000000001); runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BB0000000000000000000004); runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0000000000000000000001 /* KALKULATOR */ = {
+			isa = PBXNativeTarget; buildConfigurationList = FF0000000000000000000002;
+			buildPhases = (DD0000000000000000000001, DD0000000000000000000002);
+			buildRules = (); dependencies = (); name = "KALKULATOR"; productName = "KALKULATOR";
+			productReference = AA0000000000000000000005; productType = "com.apple.product-type.application";
+		};
+		FF0000000000000000000001 = {
+			isa = PBXProject; attributes = { LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; };
+			buildConfigurationList = FF0000000000000000000003; compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base);
+			mainGroup = CC0000000000000000000002; productRefGroup = CC0000000000000000000002;
+			projectDirPath = ""; projectRoot = ""; targets = (EE0000000000000000000001);
+		};
+		GG0000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGNING_ALLOWED = NO; CODE_SIGNING_REQUIRED = NO;
+			CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = App/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 15.0; MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.lidap.kalkulator; PRODUCT_NAME = "KALKULATOR";
+			SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";
+		}; name = Debug; };
+		GG0000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGNING_ALLOWED = NO; CODE_SIGNING_REQUIRED = NO;
+			CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = App/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 15.0; MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.lidap.kalkulator; PRODUCT_NAME = "KALKULATOR";
+			SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";
+		}; name = Release; };
+		GG0000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 15.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+		GG0000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 15.0; SWIFT_VERSION = 5.0; }; name = Release; };
+		FF0000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (GG0000000000000000000001, GG0000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FF0000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (GG0000000000000000000003, GG0000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = FF0000000000000000000001;
+}
